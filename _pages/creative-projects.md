@@ -15,7 +15,7 @@ author_profile: true
 <p>Henry Frost arrived in Boston in 1852 and spent his life recording bodies, first the names in a YMCA gym register, then his own. Ms. Yan, a fitness coach in Beijing in 2026, logs her steps, sleep, and heart rate on a watch. They write to each other across 174 years and never meet. Neither one began: each kept recording on their own side until the two frequencies matched and the letters appeared in between. Cause and effect form a loop here, not a line.</p>
 <p>The homepage is a chain of musical notes running from 1852 to 2026, with the diary and the letters sharing one staff. The connection ends Frost's long solitude, but it also makes him mortal: to be linked is to begin to age, and finally to end. A person, the letters suggest, is not kept alive by living but by someone recording them, day after day, without missing one.</p>
 </div>
-<p class="entry-card__links"><a href="https://bewithered.netlify.app/" target="_blank" rel="noopener">Open the project &rarr;</a></p>
+<p class="entry-card__links"><a href="https://bewithered.netlify.app/index-en" target="_blank" rel="noopener">Open the project &rarr;</a></p>
 </div>
 </div>
 
