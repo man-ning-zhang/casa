@@ -54,3 +54,57 @@ It works on both phones and desktops. On a phone, tap the notes and drag the moo
 ### A note on the text
 
 Built under hackathon time pressure, the fifty letters were drafted from archival material and the podcast corpus, and they still carry the seams of that process. When there is more time, I plan to revise them by hand, one letter at a time.
+
+<div class="section-rule">Theater</div>
+
+<div class="entry-list">
+
+<div class="entry-card">
+<p class="entry-card__year">Fall 2025 &middot; Brandeis Theater Department</p>
+<h3 class="entry-card__title">Dance Nation</h3>
+<p class="entry-card__meta">by Clare Barron &middot; directed by Michelle M. Aguillon &middot; <strong>Amina</strong></p>
+<div class="entry-card__body">
+<p>Clare Barron's play follows a troupe of pre-teen competitive dancers chasing a national title while puberty, ambition, and friendship reshape them. I played Amina, the near-perfect dancer whose discipline masks a fierce rivalry with Zuzu.</p>
+</div>
+<div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
+<figure>
+<a href="{{ '/images/theater/dance-nation-02.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/dance-nation-02.jpg' | relative_url }}" alt="Manning Zhang as Amina in Dance Nation, in a black dress under blue stage light"></a>
+<figcaption>Amina, under the stage lights.</figcaption>
+</figure>
+</div>
+<p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
+</div>
+
+<div class="entry-card">
+<p class="entry-card__year">Spring 2025 &middot; Brandeis Theater Department</p>
+<h3 class="entry-card__title">Intractable Woman</h3>
+<p class="entry-card__meta">by Stefano Massini, translated by Paula Wing &middot; directed by Dmitry Troyanovsky &middot; <strong>Ensemble</strong></p>
+<div class="entry-card__body">
+<p>Stefano Massini's play follows Anna Politkovskaya, the Russian investigative journalist who reported on the Chechen war and was murdered in 2006. The ensemble carries her voice collectively, so that one woman's testimony is spoken by many bodies at once. I performed in the ensemble.</p>
+</div>
+<div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
+<figure>
+<a href="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" alt="Manning Zhang in the ensemble of Intractable Woman, listening with her chin in her hand"></a>
+<figcaption>In the ensemble, listening.</figcaption>
+</figure>
+</div>
+<p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
+</div>
+
+<div class="entry-card">
+<p class="entry-card__year">Fall 2024 &middot; Brandeis Theater Department</p>
+<h3 class="entry-card__title">Everybody</h3>
+<p class="entry-card__meta">by Branden Jacobs-Jenkins &middot; directed by Jacqui Parker &middot; <strong>Death</strong></p>
+<div class="entry-card__body">
+<p>Branden Jacobs-Jenkins reworks the medieval morality play Everyman into a contemporary reckoning: Everybody is summoned by Death to account for a life and to find someone willing to go along. I played Death.</p>
+</div>
+<div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
+<figure>
+<a href="{{ '/images/theater/everybody-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/everybody-01.jpg' | relative_url }}" alt="Manning Zhang as Death in Everybody, in a red denim suit with hands on hips"></a>
+<figcaption>Death, in red denim.</figcaption>
+</figure>
+</div>
+<p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
+</div>
+
+</div>
