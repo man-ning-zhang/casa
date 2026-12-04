@@ -84,8 +84,8 @@ Built under hackathon time pressure, the fifty letters were drafted from archiva
 </div>
 <div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
 <figure>
-<a href="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" alt="Manning Zhang in the ensemble of Intractable Woman, listening with her chin in her hand"></a>
-<figcaption>In the ensemble, listening.</figcaption>
+<a href="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" alt="Manning Zhang with the ensemble of Intractable Woman, seated on the steps"></a>
+<figcaption>The ensemble, on the steps.</figcaption>
 </figure>
 </div>
 <p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
