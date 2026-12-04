@@ -69,7 +69,7 @@ Built under hackathon time pressure, the fifty letters were drafted from archiva
 <div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
 <figure>
 <a href="{{ '/images/theater/dance-nation-02.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/dance-nation-02.jpg' | relative_url }}" alt="Manning Zhang as Amina in Dance Nation, in a black dress under blue stage light"></a>
-<figcaption>Amina, under the stage lights.</figcaption>
+<figcaption>Amina opens her arms to the house.</figcaption>
 </figure>
 </div>
 <p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
@@ -85,7 +85,7 @@ Built under hackathon time pressure, the fifty letters were drafted from archiva
 <div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
 <figure>
 <a href="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/intractable-woman-01.jpg' | relative_url }}" alt="Manning Zhang with the ensemble of Intractable Woman, seated on the steps"></a>
-<figcaption>The ensemble, on the steps.</figcaption>
+<figcaption>Seven of us on the steps.</figcaption>
 </figure>
 </div>
 <p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
@@ -101,7 +101,7 @@ Built under hackathon time pressure, the fifty letters were drafted from archiva
 <div class="cp-gallery" style="grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto">
 <figure>
 <a href="{{ '/images/theater/everybody-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/images/theater/everybody-01.jpg' | relative_url }}" alt="Manning Zhang as Death in Everybody, in a red denim suit with hands on hips"></a>
-<figcaption>Death, in red denim.</figcaption>
+<figcaption>Death arrives in red denim and white stitching.</figcaption>
 </figure>
 </div>
 <p class="entry-card__meta" style="margin-top:8px">Photography: Ken Yotsukura</p>
